@@ -1,0 +1,17 @@
+{
+  "title": "Deep Learning in PyTorch",
+  "slug": "deep-learning-pytorch",
+  "tagline": "LSTMs for corrupted ciphers, compact CNNs for digits, and a VAE and a GAN for faces.",
+  "category": "Deep Learning",
+  "tags": ["computer vision", "efficient CNNs", "transfer learning", "LSTM", "VAE", "GAN"],
+  "tech": ["Python", "PyTorch", "torchvision", "NumPy", "Matplotlib", "pytest"],
+  "highlights": [
+    "93.06% on SVHN with 36,554 parameters, against 93.24% for a CNN with 1,129,610",
+    "90.59% of characters decoded from messages with 12.5% of the text missing",
+    "94.02% on two unseen digits after fine-tuning on 200 images"
+  ],
+  "hero_image": "assets/overview.png",
+  "year": 2024,
+  "team_size": 3,
+  "featured": true
+}

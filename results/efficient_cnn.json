@@ -1,0 +1,92 @@
+{
+ "test_images": 26032,
+ "parameter_budget": 150000,
+ "models": [
+  {
+   "name": "Plain CNN",
+   "parameters": 1129610,
+   "test_accuracy": 93.24
+  },
+  {
+   "name": "Fire modules, 1x1 only",
+   "parameters": 156948,
+   "test_accuracy": 56.5
+  },
+  {
+   "name": "Separable, 5 blocks",
+   "parameters": 36554,
+   "test_accuracy": 93.06
+  },
+  {
+   "name": "Separable, 7 blocks",
+   "parameters": 81178,
+   "test_accuracy": 93.36
+  },
+  {
+   "name": "Separable, 12 blocks",
+   "parameters": 287546,
+   "test_accuracy": 93.96
+  }
+ ],
+ "train_loss": {
+  "plain_cnn": [
+   2.1877,
+   1.8657,
+   1.3967,
+   0.886,
+   0.5937,
+   0.4724,
+   0.4047,
+   0.3652,
+   0.3379,
+   0.3155,
+   0.2981,
+   0.2826,
+   0.2709,
+   0.2636,
+   0.2527
+  ],
+  "separable_12_blocks": [
+   0.9584,
+   0.3831,
+   0.3204,
+   0.284,
+   0.2627,
+   0.247,
+   0.2307,
+   0.218,
+   0.2099,
+   0.2034
+  ]
+ },
+ "transfer": {
+  "train_images": 200,
+  "test_images": 9407,
+  "stages": [
+   [
+    "none",
+    6.61
+   ],
+   [
+    "block 9",
+    92.74
+   ],
+   [
+    "blocks 9-8",
+    93.1
+   ],
+   [
+    "blocks 9-7",
+    92.31
+   ],
+   [
+    "blocks 9-6",
+    92.17
+   ],
+   [
+    "blocks 9-5",
+    94.02
+   ]
+  ]
+ }
+}
